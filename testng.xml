@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AutomationExercise focused UI tests" verbose="1">
+    <test name="Product, signup, and login scenarios">
+        <classes>
+            <class name="com.example.automationexercise.tests.ProductsPageTests"/>
+            <class name="com.example.automationexercise.tests.SignupLoginTests"/>
+        </classes>
+    </test>
+</suite>
