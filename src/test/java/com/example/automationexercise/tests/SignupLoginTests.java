@@ -35,7 +35,7 @@ public class SignupLoginTests extends BaseTest {
     public void validLoginSucceeds() {
         HomePage homePage = loginAsConfiguredUser();
 
-        assertTrue(homePage.isLoggedIn(), "Valid credentials should log the user in");
+        assertTrue(homePage.isLoggedIn(), "Valid credentials should logs the user in");
         homePage.logout();
     }
 }
